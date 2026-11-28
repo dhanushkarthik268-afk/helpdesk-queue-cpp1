@@ -1,0 +1,60 @@
+id,arrival,name,category,minutes
+1,08:08,Pedro Haddad,Wi-Fi,8
+2,08:39,Zoe Costa,Email,9
+3,08:40,Aisha Haddad,Printer,10
+4,08:47,Kavya Garcia,Password reset,8
+5,08:50,Aisha Kim,Account locked,4
+6,08:58,Fatima Okafor,Password reset,4
+7,08:59,Jamal Patel,Software install,21
+8,09:03,Hiro Lopez,Wi-Fi,15
+9,09:17,Arjun Patel,Wi-Fi,13
+10,09:31,Wen Haddad,Printer,15
+11,09:38,Dev Silva,Wi-Fi,10
+12,09:54,Fatima Costa,Printer,11
+13,09:57,Noah Silva,Printer,13
+14,10:10,Ximena Brooks,Printer,10
+15,10:19,Tyler Ahmed,Laptop repair,34
+16,10:20,Ben Fischer,Email,8
+17,10:30,Ben Novak,Wi-Fi,10
+18,10:35,Diana Lopez,Account locked,6
+19,10:37,Hiro Lopez,Wi-Fi,9
+20,10:45,Ximena Nguyen,Wi-Fi,14
+21,10:50,Rahul Fischer,Printer,17
+22,10:53,Sofia Walsh,Account locked,6
+23,10:59,Wen Chen,Email,12
+24,11:02,Fatima Okafor,Wi-Fi,8
+25,11:14,Chen Haddad,Email,9
+26,11:16,Arjun Garcia,Account locked,5
+27,11:21,Ben Murphy,Wi-Fi,8
+28,11:29,Hiro Ahmed,Password reset,4
+29,11:30,Ethan Kim,Wi-Fi,10
+30,11:35,Mei Tanaka,Wi-Fi,18
+31,11:37,Jamal Fischer,Wi-Fi,17
+32,11:41,Diana Silva,Printer,10
+33,11:42,Kavya Costa,Email,12
+34,11:43,Uma Brooks,Wi-Fi,16
+35,11:54,Victor Rossi,Password reset,5
+36,11:58,Ximena Lopez,Software install,16
+37,11:59,Jamal Lopez,Email,11
+38,12:31,Rahul Costa,Software install,24
+39,12:37,Sofia Rossi,Email,6
+40,12:46,Chen Novak,Wi-Fi,16
+41,13:01,Diana Walsh,Account locked,6
+42,13:24,Tyler Fischer,Email,6
+43,13:27,Liam Chen,Password reset,4
+44,13:28,Yusuf Iyer,Printer,20
+45,13:31,Hiro Novak,Password reset,7
+46,13:54,Quinn Kim,Password reset,5
+47,14:01,Bella Murphy,Printer,10
+48,14:05,Carlos Chen,Wi-Fi,13
+49,14:06,Bella Garcia,Email,6
+50,14:10,Bella Fischer,Wi-Fi,8
+51,14:25,Chen Iyer,Printer,13
+52,14:29,Fatima Murphy,Printer,15
+53,14:48,Rahul Silva,Software install,24
+54,14:59,Jamal Tanaka,Laptop repair,26
+55,15:26,Quinn Costa,Wi-Fi,10
+56,15:47,Uma Chen,Wi-Fi,17
+57,16:02,Kavya Brooks,Password reset,8
+58,16:39,Diana Novak,Printer,15
+59,16:50,Sofia Rossi,Laptop repair,22
